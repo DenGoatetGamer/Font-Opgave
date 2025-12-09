@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&display=swap');
+.Nyhedsartiklen-overskrift{
+    font-family: 'Arial Black', sans-serif;
+    font-size: 36px;
+    color: #212121;
+    width: 100%;
+    margin: auto;
+}
+.text { 
+    width: 60%;
+    margin: auto;
+    columns: 2;
+}
+.indvitation {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 20px;
+    color: #c7ad03;
+    width: 60%;
+    margin: auto;
+}
+.MetalEvent {
+    font-family: 'Impact', Charcoal, sans-serif;    
+    font-size: 24px;
+    color: #ff0000;
+    width: 60%;
+    margin: auto;
+    
+}
+
+ 
+  
+.forfatter {
+   font-family: "Arimo", sans-serif;
+}
+blockquote {
+   
+    margin: 20px 0;
+    padding-left: 0px;
+}
